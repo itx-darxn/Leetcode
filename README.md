@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/darsan888/Leetcode/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/darsan888/Leetcode/tree/master/0007-reverse-integer) |
 | [0066-plus-one](https://github.com/darsan888/Leetcode/tree/master/0066-plus-one) |
+| [0070-climbing-stairs](https://github.com/darsan888/Leetcode/tree/master/0070-climbing-stairs) |
 | [0258-add-digits](https://github.com/darsan888/Leetcode/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/darsan888/Leetcode/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/darsan888/Leetcode/tree/master/0268-missing-number) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/darsan888/Leetcode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/darsan888/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Divide and Conquer
 |  |
@@ -218,4 +220,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/darsan888/Leetcode/tree/master/0739-daily-temperatures) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/darsan888/Leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
